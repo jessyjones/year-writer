@@ -1,0 +1,6 @@
+name: Year Writer
+icon: 🎆
+description: Light-painting year writer. Set the text on the web page, arm, then press the start button and walk the digits.
+
+bricks:
+  - arduino:web_ui

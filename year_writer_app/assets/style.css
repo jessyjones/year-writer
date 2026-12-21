@@ -1,0 +1,41 @@
+body {
+  background: #111111;
+  color: #dddddd;
+  font-family: sans-serif;
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+label {
+  display: block;
+  margin-top: 14px;
+}
+
+input[type="text"], select {
+  font-size: 18px;
+  background: #222222;
+  color: #dddddd;
+  border: 1px solid #555555;
+  padding: 6px;
+}
+
+input[type="range"] {
+  width: 100%;
+}
+
+pre {
+  background: #000000;
+  color: #ffcc66;
+  padding: 10px;
+  font-size: 16px;
+  overflow-x: auto;
+}
+
+button {
+  font-size: 20px;
+  padding: 10px 30px;
+  background: #333333;
+  color: #ffffff;
+  border: 1px solid #777777;
+}

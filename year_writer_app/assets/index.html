@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Year Writer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Year Writer</h1>
+
+<label for="yearTextInput">Text (0-9, A-Z, space; up to 8)</label>
+<input id="yearTextInput" type="text" value="2027" maxlength="8">
+
+<label for="colorModeSelect">Color mode</label>
+<select id="colorModeSelect">
+  <option value="rainbow" selected>rainbow</option>
+  <option value="confetti">confetti</option>
+</select>
+
+<p>Timing is fixed: 350 ms per position (flash 180 ms), 1 s gap between digits, 3 s countdown. Brightness is fixed at 15 %.</p>
+
+
+<h2>Walk order preview</h2>
+<pre id="asciiPreview"></pre>
+
+<p>Total run time: <span id="totalSecondsText"></span> s</p>
+<p>Suggested shutter time: <span id="shutterSecondsText"></span> s</p>
+
+<button id="armButton" type="button">Arm</button>
+<p id="statusLine">Not armed yet.</p>
+
+<script src="app.js"></script>
+</body>
+</html>
